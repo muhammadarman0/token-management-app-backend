@@ -1,4 +1,4 @@
-const mongoose = require("mongoose");
+import mongoose from "mongoose";
 
 const connectDB = async () => {
   if (!process.env.MONGO_URI) throw new Error("MONGO_URI is not set");
@@ -6,4 +6,4 @@ const connectDB = async () => {
   console.log("MongoDB connected");
 };
 
-module.exports = connectDB;
+export default connectDB;
